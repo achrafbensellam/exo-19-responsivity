@@ -1,0 +1,703 @@
+/* welcome  */
+/* ** start besmillah ** */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Orbitron', sans-serif;
+    box-sizing: border-box;
+
+}
+
+.Body-atems {
+    background-color: rgb(1, 21, 30);
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+
+/* ! this the header */
+.DEVHORIZON {
+    color: rgb(141, 180, 72);
+}
+
+.headerLink {
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    width: 5%;
+    height: 5%;
+    padding: 0.6rem;
+
+}
+
+.headerNAV {
+    display: flex;
+    gap: 4%;
+
+}
+
+.headerLink:hover {
+    border-color: rgb(141, 180, 72);
+    color: rgb(141, 180, 72);
+
+}
+
+.headerElements {
+    padding-right: 1.7rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgb(141, 180, 72);
+    padding-bottom: 2%;
+}
+
+/* ! header finished --------------------------------- */
+
+/* ! this is the main  */
+/* todo hero section */
+.heroSection {
+    display: flex;
+    gap: 2%;
+    /* height: 30rem; */
+    margin-top: 4%;
+}
+
+.herosectiontitle {
+    background-color: rgb(252, 239, 231);
+    width: 60%;
+    padding: 2%;
+
+
+}
+
+.herosectiondate {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid black;
+    padding-top: 2%;
+}
+
+.herosectionsecondfotherdiv {
+    background-image: url(/public/images/68aa99f8-d399-4309-a5d6-18014a4fe591.jpg);
+    width: 40%;
+    background-size: cover;
+    padding: 2%;
+}
+
+.wherecodemeets {
+    font-size: 4rem;
+    font-weight: 900;
+    margin-bottom: 20%;
+}
+
+.FEATUREDKEYNOTE {
+    margin-bottom: 2%;
+}
+
+.elenavasquez {
+    font-weight: 900;
+    font-size: 2rem;
+    margin-bottom: 1.5%;
+}
+
+.PRINCIPALFRONTEND {
+    font-size: small;
+    width: 60%;
+    margin-bottom: 15%;
+}
+
+.THENEXTFRONTIER {
+    font-size: 1rem;
+    font-weight: bold;
+    width: 70%;
+    margin-bottom: 2%;
+
+}
+
+.heroSectionBTN {
+    padding: 3%;
+    margin-top: 8%;
+    background: transparent;
+    box-shadow: 1px 1px 1px 1px;
+    cursor: pointer;
+    transition: 0.8s ease;
+
+}
+
+.heroSectionBTN:hover {
+    background-color: rgb(141, 180, 72);
+    color: azure;
+    transform: scale(1.1);
+}
+
+/* todo hero section finished----------------------------------- */
+/* todo section 2  */
+.TRACKS {
+    color: rgb(141, 180, 72);
+    margin: 2% 0%;
+}
+
+.secondSectionFirstCard {
+    border: 1px solid white;
+    color: white;
+    width: 24.75%;
+    padding: 1%;
+    box-shadow: 1px 2px 1px 1px white;
+    line-height: 1.5rem;
+}
+
+.secondSectionCards {
+    display: flex;
+    gap: 1%;
+}
+
+.frontend {
+    color: rgb(245, 231, 200);
+    padding-bottom: 3%;
+}
+
+.performance {
+    padding-bottom: 3%;
+    color: rgb(202, 163, 166);
+}
+
+.accessibility {
+    padding-bottom: 3%;
+    color: rgb(172, 198, 222);
+}
+
+.tooling {
+    color: rgb(177, 178, 213);
+    padding-bottom: 3%;
+}
+
+/* todo section 2 finished ------------------------------------ */
+/* todo section 3 */
+    .thirdsectionelena {
+        background-color: rgb(3, 32, 42);
+        width: 20rem;
+    }
+
+.thirdsectionFirstcard {
+    width: fit-content;
+}
+
+.thirdsectionelenavasquez {
+    color: white;
+
+}
+
+.PRINCIPALFRONTED {
+    color: white;
+    width: 70%;
+    font-size: small;
+    line-height: 1.5rem;
+}
+
+.thirdsectionsecondDIV {
+    padding: 3%;
+    line-height: 3rem;
+}
+
+.NEXTDIV {
+    padding: 3%;
+
+
+
+}
+
+.PIC {
+    width: 100%;
+}
+
+.NEXTPARA {
+    border-top: 1px solid rgb(171, 206, 139);
+    color: rgb(171, 206, 139);
+    padding-top: 1.5rem;
+}
+
+.thirdsection {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2%;
+}
+
+.thirdsectionBTN {
+    margin-top: 4rem;
+    text-align: center;
+}
+
+.VIEWALLSPEAKERSBTN {
+    padding: 1%;
+    box-shadow: 1px 2px 1px 1px white;
+    cursor: pointer;
+    background: transparent;
+    color: white;
+    transition: 1s ease;
+}
+
+.VIEWALLSPEAKERSBTN:hover {
+    background-color: rgb(61, 113, 176);
+    transform: scale(1.1);
+}
+
+/* todo section 3 finished ----------------------------------- */
+/* todo section 4 */
+.firstBILL {
+    display: flex;
+
+}
+
+.PERFORMANCE {
+    width: 3%;
+    height: 11rem;
+    background: transparent;
+    /* background-color: aquamarine; */
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    border-top: 1px solid white;
+    border-left: 1px solid white;
+    border-bottom: 1px solid white;
+
+}
+
+.PERFORMANCE1 {
+    color: rgb(254, 201, 195);
+    font-weight: bolder;
+    transform: rotate(271deg);
+}
+
+.PERFORMANCE2 {
+    background-color: rgb(254, 201, 195);
+    width: 84%;
+    height: 11rem;
+    padding: 2%;
+    line-height: 2rem;
+}
+
+.PERFORMANCE3 {
+    background-color: rgb(254, 201, 195);
+    border-left: 3px black dashed;
+    width: 13%;
+    height: 11rem;
+    text-align: center;
+    padding-top: 1%;
+}
+
+.barcode {
+    width: 80%;
+}
+
+.videocompression {
+    font-size: 1.5rem;
+}
+
+.DINESH {
+    font-weight: bolder;
+}
+
+.PIED {
+    color: rgb(50, 49, 49);
+}
+
+.SHOWDETAILS {
+    font-size: small;
+}
+
+.forthsectionFOTHERdiv {
+    display: flex;
+    flex-direction: column;
+    gap: 3%;
+}
+.VIEWALLSPEAKERSBTN4 {
+    padding: 1%;
+    box-shadow: 1px 2px 1px 1px white;
+    cursor: pointer;
+    background: transparent;
+    color: white;
+    transition: 1s ease;
+}
+
+.VIEWALLSPEAKERSBTN4:hover {
+    background-color: rgb(61, 113, 176);
+    transform: scale(1.1);
+}
+
+/* ! THIS THE FOOTER */
+.footercontent {
+    margin-top: 4%;
+}
+
+.footLINK {
+    text-decoration: none;
+    color: white;
+}
+
+.footerDIV1 {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid rgb(171, 206, 139);
+    padding-top: 2%;
+
+
+}
+
+.footerDIVLINKS {
+    display: flex;
+    justify-content: space-around;
+    width: 40%;
+    line-height: 2REM;
+}
+
+.footDEVHORIZON {
+    color: rgb(183, 222, 98);
+    font-size: 500;
+    margin-bottom: 1%;
+}
+
+.footPARA {
+    width: 60%;
+    line-height: 1.5rem;
+}
+
+.footerDIV2 {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    border-top: 1px solid rgb(183, 222, 98);
+    margin-top: 3%;
+    padding-top: 2%;
+}
+
+.copy {
+    font-size: 0.75rem;
+}
+
+.back {
+    color: white;
+    text-decoration: none;
+
+}
+
+.backPARA:hover {
+    text-shadow: 0px 0px 38px rgb(183, 222, 98);
+    transform: scale(1.1);
+    transition: 0.9s ease;
+}
+/* ? responsivity phone ---------------------------------*/
+@media (max-width:425px) {
+   .Body-atems {
+    background-color: rgb(1, 21, 30);
+    /* padding: 2rem; */
+    flex-wrap: wrap;
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* height: 10000vh; */
+
+}
+  
+
+    .headerElements {
+        /* padding-right: 1.7rem; */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        border-bottom: 1px solid rgb(141, 180, 72);
+        padding-bottom: 40%;
+        width: 100%;
+    }
+
+    .headerNAV {
+        display: grid;
+        text-align: center;
+        gap: 55%;
+    }
+
+    .heroSection {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        /* height: 30rem; */
+        margin-top: 4%;
+
+    }
+
+    .secondSectionCards {
+        display: flex;
+        flex-direction: column;
+        gap: 1%;
+    }
+
+
+    /* * footer */
+    .footerDIV2 {
+        display: flex;
+        /* flex-direction: column; */
+        text-align: center;
+        /* justify-content: space-between; */
+        color: white;
+        border-top: 1px solid rgb(183, 222, 98);
+        margin-top: 3%;
+        padding-top: 2%;
+        width: 100%;
+    }
+
+    .footerDIVLINKS {
+        display: flex;
+        flex-direction: column;
+        /* justify-content: space-around; */
+        width: 40%;
+        line-height: 2REM;
+    }
+
+    .footerDIV1 {
+        color: white;
+        display: flex;
+        flex-direction: column;
+        /* justify-content: space-between; */
+        border-top: 1px solid rgb(171, 206, 139);
+        padding-top: 2%;
+width: 100%;
+
+    }
+    .herosectiontitle {
+    background-color: rgb(252, 239, 231);
+    width: 100%;
+    padding: 2%;
+
+
+}
+.wherecodemeets {
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 20%;
+}
+.herosectionsecondfotherdiv {
+    background-image: url(/publi/images/68aa99f8-d399-4309-a5d6-18014a4fe591.jpg);
+    width: 100%;
+    background-size: cover;
+    padding: 2%;
+    background-color: aqua;
+    /* text-align: center; */
+}
+.heroSectionBTN {
+    padding: 3%;
+    margin-top: 8%;
+    background: transparent;
+    box-shadow: 1px 1px 1px 1px;
+    cursor: pointer;
+    transition: 0.8s ease;
+width: 100%;
+}
+.heroSectionBTN:hover {
+    background-color: rgb(141, 180, 72);
+    color: azure;
+    transform: scale(1.03);
+}
+.TRACKS {
+    color: rgb(141, 180, 72);
+    margin: 6% 0%;
+}
+.secondSectionFirstCard {
+    border: 1px solid white;
+    color: white;
+    width: 100%;
+    padding: 3%;
+    box-shadow: 1px 2px 1px 1px white;
+    line-height: 1.5rem;
+}
+.secondSectionCards {
+    display: flex;
+    gap: 20px;
+}
+  .thirdsection {
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+    .thirdsectionFirstcard {
+    width: fit-content;
+}
+.thirdsectionelena {
+    background-color: rgb(3, 32, 42);
+    width: 100%;
+}
+.TRACKS {
+    color: rgb(141, 180, 72);
+    margin: 10px 0px;
+}
+.VIEWALLSPEAKERSBTN4 {
+    padding: 1%;
+    box-shadow: 1px 2px 1px 1px white;
+    cursor: pointer;
+    background: transparent;
+    color: white;
+    transition: 1s ease;
+    margin-top: 550px
+}
+
+.footercontent {
+    margin-top: 5%;
+    width: 100%;
+}
+.firstBILL {
+    display: flex;
+    flex-direction: column;
+
+}
+.PERFORMANCE {
+    width: 100%;
+    height: 1.5rem;
+    background: transparent;
+    /* background-color: aquamarine; */
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    border-top: 1px solid white;
+    border-left: 1px solid white;
+    border-right: 1px solid white;
+
+}
+.PERFORMANCE1 {
+    color: rgb(254, 201, 195);
+    font-weight: bolder;
+    transform: rotate(0deg);
+}
+.PERFORMANCE2 {
+    background-color: rgb(254, 201, 195);
+    width: 100%;
+    height: 11rem;
+    padding: 2%;
+    line-height: 2rem;
+}
+.videocompression {
+    font-size: 1rem;
+}
+.PERFORMANCE3 {
+    background-color: rgb(254, 201, 195);
+    border-top: 3px black dashed;
+    border-left: 0px black dashed;
+    width: 100%;
+    height: 4rem;
+    text-align: center;
+    padding-top: 1%;
+    display: flex;
+    gap: 10%;
+}
+.barcode {
+    /* width: 100%; */
+    height: 40px;
+}
+.forthsectionFOTHERdiv {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.DEVHORIZON {
+    color: rgb(141, 180, 72);
+    font-size: 23px;
+    text-align: center;
+}
+}
+/* ? responsivity tablete ---------------------------------*/
+@media(426px <= width <= 768px){
+    .Body-atems{
+/* display: flex;
+justify-content: center;
+align-items: center;
+width: 100%; */
+    }
+   .heroSection {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* height: 30rem; */
+    margin-top: 4%;
+}
+.herosectiontitle {
+    background-color: rgb(252, 239, 231);
+    width: 100%;
+    padding: 2%;
+
+
+}
+.herosectionsecondfotherdiv {
+    background-image: url(/public/images/68aa99f8-d399-4309-a5d6-18014a4fe591.jpg);
+    width: 100%;
+    background-size: cover;
+    padding: 2%;
+}
+.secondSectionCards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+.thirdsection {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2%;
+}
+.footerDIV1 {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-top: 1px solid rgb(171, 206, 139);
+    padding-top: 2%;
+}
+.footerDIVLINKS {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    line-height: 2REM;
+    margin-top: 50px;
+}
+.footPARA {
+    width: 100%;
+    line-height: 1.5rem;
+    font-size: 14px;
+}
+.VIEWALLSPEAKERSBTN4 {
+    padding: 1%;
+    box-shadow: 1px 2px 1px 1px white;
+    cursor: pointer;
+    background: transparent;
+    color: white;
+    transition: 1s ease;
+    margin-top: 100px;
+    margin-bottom: 20px;
+}
+.forthsectionFOTHERdiv {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+.secondSectionFirstCard {
+    border: 1px solid white;
+    color: white;
+    width: 100%;
+    padding: 1%;
+    box-shadow: 1px 2px 1px 1px white;
+    line-height: 1.5rem;    
+}
+.DEVHORIZON {
+    color: rgb(141, 180, 72);
+    font-size:large;
+}
+.headerLink {
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    width: 1%;
+    height: 1%;
+    padding: 0.6rem;
+
+}
+.thirdsectionelena {
+        background-color: rgb(3, 32, 42);
+        width:100%;
+    }
+}
